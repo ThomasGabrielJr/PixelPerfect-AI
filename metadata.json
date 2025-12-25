@@ -1,0 +1,5 @@
+{
+  "name": "PixelPerfect AI Editor",
+  "description": "A powerful image editing application powered by Gemini 2.5 Flash Image. Upload photos and use natural language prompts to edit, enhance, and transform your images with high fidelity.",
+  "requestFramePermissions": []
+}
